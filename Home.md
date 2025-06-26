@@ -4,7 +4,7 @@ Análisis:
 - [ ] Cruce de las bases de datos
 - [x] División del dataset en bases de train y test
 - [ ] Limpieza e imputación de datos
-- [] Entrenamiento y evaluación de los modelos predictivos
+- [ ] Entrenamiento y evaluación de los modelos predictivos
 - [ ] Selección del mejor modelo
 - [ ] Scoreo del modelo para un dataset de aplicación (sin target o attrition)
 
