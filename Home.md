@@ -29,7 +29,7 @@ GitHub Actions:
 - [x] Pipeline de inferencia online
 - [x] Pipeline de CICD con Github actions
 - [ ] Monitoreo de modelo (concept y data drift) - Opcional - Germain
-- [ ] Reentrenamiento continuo - Opcional - Diego
+- [x] Reentrenamiento continuo - Opcional - Diego
 
 Presentación:
 - [ ] Presentación - Sebastian
