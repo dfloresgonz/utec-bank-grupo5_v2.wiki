@@ -1,12 +1,12 @@
 Pendientes
 
 Análisis:
-- [ ] Cruce de las bases de datos - Jeremy
+- [x] Cruce de las bases de datos - Jeremy
 - [x] División del dataset en bases de train y test
 - [x] Limpieza e imputación de datos
 - [x] Entrenamiento y evaluación de los modelos predictivos
-- [ ] Selección del mejor modelo - Jeremy
-- [ ] Scoreo del modelo para un dataset de aplicación (sin target o attrition) - Jeremy
+- [x] Selección del mejor modelo - Jeremy
+- [x] Scoreo del modelo para un dataset de aplicación (sin target o attrition) - Jeremy
 
 Uso de Git y GitHub para el versionamiento del código:
 - [x] Uso de repositorio plantilla
