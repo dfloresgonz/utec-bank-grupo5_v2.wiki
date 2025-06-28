@@ -23,9 +23,9 @@ analítico.
 
 Despliegue del modelo (proceso de inferencia) en AWS usando pipelines CI/CD con
 GitHub Actions:
-- [ ] Diagrama de arquitectura de componentes de la solución de MLOps - Sebastian
+- [x] Diagrama de arquitectura de componentes de la solución de MLOps - Sebastian
 - [x] Pipeline de entrenamiento
-- [ ] Pipeline de inferencia batch con configuración de scheduling - 
+- [x] Pipeline de inferencia batch con configuración de scheduling - 
 - [x] Pipeline de inferencia online
 - [x] Pipeline de CICD con Github actions
 - [ ] Monitoreo de modelo (concept y data drift) - Opcional - Germain
