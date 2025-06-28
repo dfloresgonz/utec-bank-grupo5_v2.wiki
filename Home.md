@@ -15,7 +15,7 @@ Uso de Git y GitHub para el versionamiento del código:
 - [x] Uso de PR para merge a ramas develop y master
 
 Uso de MLflow para registro de experimentos y versionamiento modelos:
-- [ ] Gestión de environments - Sebastian
+- [x] Gestión de environments - Sebastian
 - [x] Uso de experimentos y runs para tener trazabilidad de todo el proceso
 analítico.
 - [x] Tunning de hiperparámetros - Opcional
